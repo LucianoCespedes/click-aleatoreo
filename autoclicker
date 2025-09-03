@@ -1,0 +1,15 @@
+import pyautogui as p
+import time
+
+# p.sleep(1)
+# print(p.position())
+
+
+
+p.moveTo(810,406)
+timeo=0.0001
+
+for i in range(12000):
+    p.click()
+    time.sleep(timeo)
+    print(f"Clic {i+1} - Esperando {timeo:.3f} segundos")
